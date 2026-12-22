@@ -18,6 +18,6 @@ website:
 format:
   html:
     theme: cosmo
-    highlight: zenburn
+    highlight-style: zenburn
     css: styles.css
     toc: FALSE
